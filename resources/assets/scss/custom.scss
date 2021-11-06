@@ -1,0 +1,51 @@
+.content {
+    min-height: 600px;
+}
+
+.breadcrumb {
+    border: none;
+    margin-bottom: 0;
+    padding-bottom: 0.25rem;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: "\f2f6" !important;
+}
+
+.btn-p-xtra {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.content__title {
+    margin-bottom: 1.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.select2.is-invalid {
+    border-color: #ff6b68;
+    background-repeat: no-repeat;
+    background-position: center right calc(2.25rem / 4);
+    background-size: calc(2.25rem / 2) calc(2.25rem / 2);
+    background-image: url("/images/forms/form-validation-invalid.svg");
+}
+
+.table thead th {
+    text-transform: uppercase;
+}
+
+.search {
+    margin-left: 2.5rem;
+}
+
+.store-selector .input-group-text {
+    background-color: transparent;
+}
+
+.store-selector {
+    select {
+        color: #fff;
+        padding: 0.5rem 1rem 0.5rem 0.5rem;
+    }
+}

@@ -1,0 +1,1 @@
+Hi {{$first_name}}, your request has been registered and your ticket ID is {{$ticket_number}}. 1K Representative will shortly reach out to you and address your issues. You can also call us on {{config('settings.customer_support_number')}}.

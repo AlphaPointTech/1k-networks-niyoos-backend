@@ -1,0 +1,56 @@
+table.dataTable thead th, table.dataTable thead td, table.dataTable.no-footer
+{
+    border-bottom: 1px solid #f2f4f5 !important;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(242, 244, 245) !important;
+}
+
+.dataTables_wrapper .dataTables_filter input
+{
+    border: 1px solid #eceff1;
+    padding: 5px;
+}
+
+.dataTables_wrapper .dataTables_filter
+{
+    float:left !important;
+}
+
+.dataTables_wrapper .dt-buttons
+{
+    float: right !important;
+}
+
+table.dataTable thead th, table.dataTable thead td
+{
+    padding:10px !important;
+}
+
+table.dataTable thead th, table.dataTable thead td
+{
+    font-size: 13px;
+    font-weight: 500 !important;
+    text-transform: none;
+    vertical-align: inherit;
+    padding-right: 20px !important;
+}
+
+.card-body .dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.card-body  .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover,
+.card-body .dataTables_wrapper .dataTables_paginate .paginate_button:hover
+{
+    background: #607d8b !important;
+    color: #FFF !important;
+}
+
+.dataTables_paginate.paging_simple_numbers
+{
+    padding-top: 15px !important;
+}
+
+.dataTables_length
+{
+    padding: 5px 15px 5px 0px;
+    color: #7a8085 !important;
+}

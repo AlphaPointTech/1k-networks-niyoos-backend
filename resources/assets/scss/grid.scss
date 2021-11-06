@@ -1,0 +1,32 @@
+.content {
+    width: min-content;
+    min-width: 100%;
+}
+
+.grid {
+    select {
+        appearance:revert;
+    }
+
+    tfoot {
+        tr {
+            td {
+                padding-left: 0;
+                padding-right: 0;
+                
+                nav {
+                    margin-top: 15px;
+
+                    svg {
+                        height: 20px;
+                    }
+
+                    p {
+                        margin-top: 15px;
+                        margin-bottom: 15px;
+                    }
+                }
+            }
+        }
+    }
+}

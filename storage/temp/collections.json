@@ -1,0 +1,202 @@
+[
+  {
+    "id": 2,
+    "name": "Fruit Juices",
+    "icon": "5cc860fe97855.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Chocolates & Candies",
+    "icon": "5cc8612b3f8e5.jpeg"
+  },
+  {
+    "id": 6,
+    "name": "Biscuits, Cookies & Cakes",
+    "icon": "5cc8667dc3b16.png"
+  },
+  {
+    "id": 8,
+    "name": "Health Drinks",
+    "icon": "5d30440fcb925.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Home Care",
+    "icon": "5d5e7a87ce4bb.png"
+  },
+  {
+    "id": 10,
+    "name": "Personal Care",
+    "icon": "5d5e79f1046ec.png"
+  },
+  {
+    "id": 11,
+    "name": "Edible Oils & Ghee",
+    "icon": "5d5e7ac23d2f0.png"
+  },
+  {
+    "id": 12,
+    "name": "Snacks",
+    "icon": "5d5e7992dda19.png"
+  },
+  {
+    "id": 13,
+    "name": "Flours & Rice",
+    "icon": "5d0471b334f52.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "Spread, Pickles & Sauces",
+    "icon": "5d1458cecac25.jpeg"
+  },
+  {
+    "id": 15,
+    "name": "Energy & Soft Drinks",
+    "icon": "5d19b2cd487c8.jpeg"
+  },
+  {
+    "id": 16,
+    "name": "Noodles Pasta & Vermicelli",
+    "icon": "5d1f34d0c936a.jpeg"
+  },
+  {
+    "id": 17,
+    "name": "Coffee & Tea",
+    "icon": "5d30bf93d8b56.jpeg"
+  },
+  {
+    "id": 18,
+    "name": "Dairy Products",
+    "icon": "5d30c0e34878d.jpeg"
+  },
+  {
+    "id": 19,
+    "name": "Spices",
+    "icon": "5d35f8e28f16a.jpeg"
+  },
+  {
+    "id": 20,
+    "name": "Break Fast & Snack Mixes",
+    "icon": "5d3eeb1273184.jpeg"
+  },
+  {
+    "id": 21,
+    "name": "Cereals & Granola Bars",
+    "icon": "5d3eb87a93324.jpeg"
+  },
+  {
+    "id": 23,
+    "name": "Baby Care",
+    "icon": "5d80d7b1ed1d0.png"
+  },
+  {
+    "id": 24,
+    "name": "Antiseptics & Bandages",
+    "icon": "5d88b163a9607.jpeg"
+  },
+  {
+    "id": 29,
+    "name": "RB Offers",
+    "icon": "5dc51e8300320.png"
+  },
+  {
+    "id": 31,
+    "name": "Health and Wellness",
+    "icon": "5dc93d20a4fda.jpeg"
+  },
+  {
+    "id": 35,
+    "name": "Pooja Needs",
+    "icon": "5dd6690da1a2e.jpeg"
+  },
+  {
+    "id": 36,
+    "name": "Group Buy",
+    "icon": "5defc0581ee25.jpeg"
+  },
+  {
+    "id": 37,
+    "name": "Sugar",
+    "icon": "5df0fb50c1daa.jpeg"
+  },
+  {
+    "id": 38,
+    "name": "Sanitary",
+    "icon": null
+  },
+  {
+    "id": 39,
+    "name": "Dry Fruits",
+    "icon": null
+  },
+  {
+    "id": 40,
+    "name": "Pulses",
+    "icon": null
+  },
+  {
+    "id": 41,
+    "name": "Sweets",
+    "icon": null
+  },
+  {
+    "id": 42,
+    "name": "winter offer",
+    "icon": null
+  },
+  {
+    "id": 43,
+    "name": "week offers",
+    "icon": null
+  },
+  {
+    "id": 44,
+    "name": "Sports & Fitness",
+    "icon": null
+  },
+  {
+    "id": 45,
+    "name": "Cosmetics",
+    "icon": null
+  },
+  {
+    "id": 46,
+    "name": "Kitchen and Home Appliances",
+    "icon": null
+  },
+  {
+    "id": 47,
+    "name": "Electronic",
+    "icon": null
+  },
+  {
+    "id": 48,
+    "name": "Holi Items",
+    "icon": null
+  },
+  {
+    "id": 49,
+    "name": "Sexual Wellness",
+    "icon": null
+  },
+  {
+    "id": 50,
+    "name": "Packaged Water",
+    "icon": null
+  },
+  {
+    "id": 51,
+    "name": "Candles & Match Boxes",
+    "icon": null
+  },
+  {
+    "id": 52,
+    "name": "Stationary",
+    "icon": null
+  },
+  {
+    "id": 53,
+    "name": "Tobacco Products",
+    "icon": null
+  }
+]
